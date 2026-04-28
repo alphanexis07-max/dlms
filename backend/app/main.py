@@ -47,8 +47,7 @@ app.add_middleware(RequestLoggingMiddleware)
 
 app.add_middleware(
     CORSMiddleware,
-    # allow_origins=[x.strip() for x in settings.cors_origins.split(",") if x.strip()],
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[x.strip() for x in settings.cors_origins.split(",") if x.strip()],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
